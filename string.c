@@ -6,7 +6,7 @@ int main (void)
 {
     string s = get_string("Input: ");
     printf("Output: ");
-    for (int i = 0; i < strlen(s); i++)   //inefficient because your cchecking string length each time
+    for (int i = 0; n = strlen(s);  i < n; i++)    // makes code more efficient cuz its not checking string length each time
     {
         printf("%c", s[i]);
     }
