@@ -5,6 +5,6 @@ int main (void)
 {
     string s = "HI!";
 
-    printf()
+    printf("%i %i %i %i", s[0], s[1], s[2])
 }
 
