@@ -22,7 +22,7 @@ int main(void)
 
 //only 1 variable now"""
 
-    printf(" Average: %f\n", average(N, scores));      //average function takes 2 inputs
+    printf(" Average: %f\n",(float) average(N, scores));      //average function takes 2 inputs
 }
 
 //converts data type from int to float
