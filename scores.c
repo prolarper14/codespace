@@ -17,7 +17,7 @@ int main(void)
     int scores[N];               //const = variables value shouldnt be changed after initialization, const variable should be capitalized
     for (int i =0; i < N; i++)
     {
-        socres[i] = get_int("Score: \n");
+        scores[i] = get_int("Score: \n");
     }
 
 //only 1 variable now"""
